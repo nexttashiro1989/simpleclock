@@ -1,0 +1,28 @@
+body {
+    background-color: #000000;
+    color: #ffffff;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.clock {
+    font-family: "M PLUS Rounded 1c", sans-serif;
+    font-weight: 700;
+    /* Responsive font size: 18% of viewport width */
+    font-size: 18vw;
+    line-height: 1;
+    white-space: nowrap;
+    /* Ensure it looks good on very wide screens too */
+    max-font-size: 500px; 
+}
+
+/* Adjust for landscape mobile if needed, though vw handles most cases well */
+@media (orientation: portrait) {
+    .clock {
+        font-size: 20vw;
+    }
+}
